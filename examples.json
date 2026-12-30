@@ -1,0 +1,370 @@
+[
+  [
+    4,
+    "Ratios & denominators",
+    "correct=12 total=20 minutes=20",
+    "Accuracy = 60%, Min / correct = 1.67, Correct : wrong = 12 : 8",
+    "Accuracy uses attempted answers. Minutes per correct uses correct count; if zero, it is undefined.",
+    "correct = Correct answers\ntotal = Attempted answers\nminutes = Minutes"
+  ],
+  [
+    4,
+    "Ratios & denominators",
+    "correct=12 total=30 minutes=20",
+    "Accuracy = 40%, Min / correct = 1.67, Correct : wrong = 12 : 18",
+    "Accuracy uses attempted answers. Minutes per correct uses correct count; if zero, it is undefined.",
+    "correct = Correct answers\ntotal = Attempted answers\nminutes = Minutes"
+  ],
+  [
+    6,
+    "Automation break-even",
+    "fixed=60 manual=10 auto=2 n=8",
+    "Manual = 80 min, Automated = 76 min, Saved = 4 min, Continuous tie = 7.5, First saving = 8",
+    "The strict saving condition is manual > automated. A negative saving means automation costs more. Equal per-item cost has no positive saving unless overhead is negative (excluded).",
+    "fixed = Setup minutes\nmanual = Manual min/item\nauto = Auto min/item\nn = Items"
+  ],
+  [
+    6,
+    "Automation break-even",
+    "fixed=60 manual=10 auto=10 n=8",
+    "Manual = 80 min, Automated = 140 min, Saved = -60 min, Continuous tie = None, First saving = None",
+    "The strict saving condition is manual > automated. A negative saving means automation costs more. Equal per-item cost has no positive saving unless overhead is negative (excluded).",
+    "fixed = Setup minutes\nmanual = Manual min/item\nauto = Auto min/item\nn = Items"
+  ],
+  [
+    8,
+    "Measurement error",
+    "e=90 r=100",
+    "Absolute difference = 10 cm, Percent error = 10%",
+    "Use absolute difference / reference for percent error; the reference itself may also be uncertain.",
+    "e = Estimate (cm)\nr = Reference (cm)"
+  ],
+  [
+    8,
+    "Measurement error",
+    "e=100 r=100",
+    "Absolute difference = 0 cm, Percent error = 0%",
+    "Use absolute difference / reference for percent error; the reference itself may also be uncertain.",
+    "e = Estimate (cm)\nr = Reference (cm)"
+  ],
+  [
+    10,
+    "Data distribution",
+    "data=5,6,6,7,36",
+    "Mean = 12, Median = 6, Range = 31, Population SD = 12.02, Sample variance = 180.5, Count = 5",
+    "The calculations use every value. Removing an outlier needs a defensible reason.",
+    "data = Values (comma separated)"
+  ],
+  [
+    10,
+    "Data distribution",
+    "data=5,6,6,7",
+    "Mean = 6, Median = 6, Range = 2, Population SD = 0.71, Sample variance = 0.67, Count = 4",
+    "The calculations use every value. Removing an outlier needs a defensible reason.",
+    "data = Values (comma separated)"
+  ],
+  [
+    14,
+    "Probability trials",
+    "p=50 n=100 seed=2027",
+    "Successes = 58, Observed = 58%, Model = 50%",
+    "This is a seeded simulation under independence. A long run can stabilize; the next independent trial retains its specified probability.",
+    "p = Probability (%)\nn = Trials\nseed = Reproducible seed"
+  ],
+  [
+    14,
+    "Probability trials",
+    "p=50 n=1000 seed=2027",
+    "Successes = 513, Observed = 51.3%, Model = 50%",
+    "This is a seeded simulation under independence. A long run can stabilize; the next independent trial retains its specified probability.",
+    "p = Probability (%)\nn = Trials\nseed = Reproducible seed"
+  ],
+  [
+    14,
+    "Probability trials",
+    "p=50 n=10 seed=2027",
+    "Successes = 6, Observed = 60%, Model = 50%",
+    "This is a seeded simulation under independence. A long run can stabilize; the next independent trial retains its specified probability.",
+    "p = Probability (%)\nn = Trials\nseed = Reproducible seed"
+  ],
+  [
+    19,
+    "Bayes & confusion matrix",
+    "prev=10 sens=80 fpr=10",
+    "True flags = 8, Missed errors = 2, False flags = 9, Correct rejections = 81, Precision = 47.1%, Recall = 80%, Specificity = 90%, Accuracy = 89%",
+    "Expected population of 100. Precision conditions on flags; recall conditions on actual errors. Undefined denominators stay undefined.",
+    "prev = Error prevalence (%)\nsens = Sensitivity (%)\nfpr = False-positive rate (%)"
+  ],
+  [
+    19,
+    "Bayes & confusion matrix",
+    "prev=50 sens=80 fpr=10",
+    "True flags = 40, Missed errors = 10, False flags = 5, Correct rejections = 45, Precision = 88.9%, Recall = 80%, Specificity = 90%, Accuracy = 85%",
+    "Expected population of 100. Precision conditions on flags; recall conditions on actual errors. Undefined denominators stay undefined.",
+    "prev = Error prevalence (%)\nsens = Sensitivity (%)\nfpr = False-positive rate (%)"
+  ],
+  [
+    20,
+    "Motion in one dimension",
+    "speed=2 time=8 stop=3",
+    "Displacement = 16 m, Distance = 16 m, Average velocity = 1.45 m/s",
+    "The slope while moving equals velocity; a flat segment indicates a stop. Negative velocity is direction, not negative distance.",
+    "speed = Velocity (m/s)\ntime = Motion time (s)\nstop = Stop time (s)"
+  ],
+  [
+    20,
+    "Motion in one dimension",
+    "speed=2 time=8 stop=0",
+    "Displacement = 16 m, Distance = 16 m, Average velocity = 2 m/s",
+    "The slope while moving equals velocity; a flat segment indicates a stop. Negative velocity is direction, not negative distance.",
+    "speed = Velocity (m/s)\ntime = Motion time (s)\nstop = Stop time (s)"
+  ],
+  [
+    24,
+    "Sampling variability & Wilson interval",
+    "p=80 n=5 runs=100 seed=42",
+    "First sample = 5/5, First Wilson interval = 56.6%–100%, Simulation coverage = 91%",
+    "Simulated independent Bernoulli samples. Bin left endpoints included; last includes 1. Coverage varies with discrete samples, assumptions, and simulation count; it is not a posterior probability.",
+    "p = Model success probability (%)\nn = Sample size\nruns = Repeated samples\nseed = Seed"
+  ],
+  [
+    24,
+    "Sampling variability & Wilson interval",
+    "p=80 n=100 runs=100 seed=42",
+    "First sample = 74/100, First Wilson interval = 64.6%–81.6%, Simulation coverage = 96%",
+    "Simulated independent Bernoulli samples. Bin left endpoints included; last includes 1. Coverage varies with discrete samples, assumptions, and simulation count; it is not a posterior probability.",
+    "p = Model success probability (%)\nn = Sample size\nruns = Repeated samples\nseed = Seed"
+  ],
+  [
+    27,
+    "Net force",
+    "mass=2 right=8 left=2",
+    "Net force = 6 N, Acceleration = 3 m/s²",
+    "Positive direction is right. Net zero means zero acceleration in the stated inertial constant-mass model, not necessarily rest.",
+    "mass = Mass (kg)\nright = Rightward force (N)\nleft = Leftward force (N)"
+  ],
+  [
+    27,
+    "Net force",
+    "mass=2 right=8 left=12",
+    "Net force = -4 N, Acceleration = -2 m/s²",
+    "Positive direction is right. Net zero means zero acceleration in the stated inertial constant-mass model, not necessarily rest.",
+    "mass = Mass (kg)\nright = Rightward force (N)\nleft = Leftward force (N)"
+  ],
+  [
+    28,
+    "Vectors & preference weights",
+    "x=3 y=4 w=50 z=30 other=20",
+    "Vector magnitude = 5, Score A = 4.2, Score B = 3.8, Preferred = A",
+    "Weights normalized to 50%, 30%, 20%. Scores express preferences; filter infeasible options and test other criteria.",
+    "x = Vector x\ny = Vector y\nw = Criterion A weight\nz = Criterion B weight\nother = Criterion C weight"
+  ],
+  [
+    28,
+    "Vectors & preference weights",
+    "x=3 y=4 w=10 z=30 other=60",
+    "Vector magnitude = 5, Score A = 3.8, Score B = 4.2, Preferred = B",
+    "Weights normalized to 10%, 30%, 60%. Scores express preferences; filter infeasible options and test other criteria.",
+    "x = Vector x\ny = Vector y\nw = Criterion A weight\nz = Criterion B weight\nother = Criterion C weight"
+  ],
+  [
+    29,
+    "Supply and demand",
+    "d=100 s=2 p=10",
+    "Equilibrium price = 25, Equilibrium quantity = 50, Demand − supply = 60",
+    "Simplified model Qd=max(0,d−2P), Qs=sP. The intersection is conditional, not a real market forecast.",
+    "d = Demand intercept\ns = Supply slope\np = Test price"
+  ],
+  [
+    29,
+    "Supply and demand",
+    "d=120 s=2 p=10",
+    "Equilibrium price = 30, Equilibrium quantity = 60, Demand − supply = 80",
+    "Simplified model Qd=max(0,d−2P), Qs=sP. The intersection is conditional, not a real market forecast.",
+    "d = Demand intercept\ns = Supply slope\np = Test price"
+  ],
+  [
+    30,
+    "Unit economics",
+    "price=100 cost=35 fixed=1300 n=20",
+    "Contribution/user = ৳65, Operating result = ৳0, Break-even = 20, First strict profit = 21",
+    "Illustrative costs, not ReWoo financial data. Break-even requires positive margin and stable assumed costs.",
+    "price = Price (৳/user)\ncost = Variable cost (৳/user)\nfixed = Fixed costs (৳)\nn = Users"
+  ],
+  [
+    30,
+    "Unit economics",
+    "price=100 cost=100 fixed=1300 n=20",
+    "Contribution/user = ৳0, Operating result = ৳-1,300, Break-even = None, First strict profit = None",
+    "Illustrative costs, not ReWoo financial data. Break-even requires positive margin and stable assumed costs.",
+    "price = Price (৳/user)\ncost = Variable cost (৳/user)\nfixed = Fixed costs (৳)\nn = Users"
+  ],
+  [
+    30,
+    "Unit economics",
+    "price=100 cost=150 fixed=1300 n=20",
+    "Contribution/user = ৳-50, Operating result = ৳-2,300, Break-even = None, First strict profit = None",
+    "Illustrative costs, not ReWoo financial data. Break-even requires positive margin and stable assumed costs.",
+    "price = Price (৳/user)\ncost = Variable cost (৳/user)\nfixed = Fixed costs (৳)\nn = Users"
+  ],
+  [
+    31,
+    "Capacity & backlog",
+    "arrival=12 a=12 b=5 c=9",
+    "System capacity = 5/h, Backlog at 8h = 56, Throughput upper bound = 5/h",
+    "This simplified aggregate model ignores buffer placement and startup delays. If arrivals exceed sustainable capacity, backlog grows.",
+    "arrival = Arrivals/hour\na = Stage 1 capacity/hour\nb = Stage 2 capacity/hour\nc = Stage 3 capacity/hour"
+  ],
+  [
+    31,
+    "Capacity & backlog",
+    "arrival=12 a=12 b=12 c=9",
+    "System capacity = 9/h, Backlog at 8h = 24, Throughput upper bound = 9/h",
+    "This simplified aggregate model ignores buffer placement and startup delays. If arrivals exceed sustainable capacity, backlog grows.",
+    "arrival = Arrivals/hour\na = Stage 1 capacity/hour\nb = Stage 2 capacity/hour\nc = Stage 3 capacity/hour"
+  ],
+  [
+    33,
+    "Power × duration",
+    "p1=20 h1=5 p2=50 h2=2",
+    "A = 100 Wh, B = 100 Wh, A − B = 0 Wh",
+    "Multiply average power by duration. Divide Wh by 1000 for kWh. Rated power may differ from actual draw.",
+    "p1 = Power A (W)\nh1 = Hours A\np2 = Power B (W)\nh2 = Hours B"
+  ],
+  [
+    33,
+    "Power × duration",
+    "p1=20 h1=10 p2=50 h2=2",
+    "A = 200 Wh, B = 100 Wh, A − B = 100 Wh",
+    "Multiply average power by duration. Divide Wh by 1000 for kWh. Rated power may differ from actual draw.",
+    "p1 = Power A (W)\nh1 = Hours A\np2 = Power B (W)\nh2 = Hours B"
+  ],
+  [
+    34,
+    "Rates, slopes & optimization",
+    "x=2 h=0.5 b=3",
+    "Secant slope = 4.5, Derivative = 4, Optimum of 4t−t² = 2",
+    "A smaller positive h approaches the local derivative; h=0 is undefined in the original quotient. Check endpoints and stationary points for the stated quadratic.",
+    "x = x\nh = Step h (nonzero)\nb = Feasible max t"
+  ],
+  [
+    34,
+    "Rates, slopes & optimization",
+    "x=2 h=0.1 b=3",
+    "Secant slope = 4.1, Derivative = 4, Optimum of 4t−t² = 2",
+    "A smaller positive h approaches the local derivative; h=0 is undefined in the original quotient. Check endpoints and stationary points for the stated quadratic.",
+    "x = x\nh = Step h (nonzero)\nb = Feasible max t"
+  ],
+  [
+    35,
+    "Three-month cash flow",
+    "open=500 invoice=1000 month=2 pay=400",
+    "Month 1 = ৳100, Month 2 = ৳700, Month 3 = ৳300, Lowest = ৳100",
+    "Negative balance signals a cash shortfall in this model; it does not assume financing is available. All numbers hypothetical.",
+    "open = Opening cash (৳)\ninvoice = Invoice receipt (৳)\nmonth = Receipt month\npay = Monthly payments (৳)"
+  ],
+  [
+    35,
+    "Three-month cash flow",
+    "open=500 invoice=1000 month=3 pay=400",
+    "Month 1 = ৳100, Month 2 = ৳-300, Month 3 = ৳300, Lowest = ৳-300",
+    "Negative balance signals a cash shortfall in this model; it does not assume financing is available. All numbers hypothetical.",
+    "open = Opening cash (৳)\ninvoice = Invoice receipt (৳)\nmonth = Receipt month\npay = Monthly payments (৳)"
+  ],
+  [
+    37,
+    "Feedback, stocks and delay",
+    "arrival=30 cap=20 extra=15 delay=3",
+    "Fixed capacity at W8 = 80, Delayed response at W8 = 5",
+    "Illustrative stock-flow scenario, not a measured feedback law. Response lag affects accumulated backlog.",
+    "arrival = Weekly arrivals\ncap = Normal service/week\nextra = Extra service/week\ndelay = Weeks before extra"
+  ],
+  [
+    37,
+    "Feedback, stocks and delay",
+    "arrival=30 cap=20 extra=15 delay=7",
+    "Fixed capacity at W8 = 80, Delayed response at W8 = 65",
+    "Illustrative stock-flow scenario, not a measured feedback law. Response lag affects accumulated backlog.",
+    "arrival = Weekly arrivals\ncap = Normal service/week\nextra = Extra service/week\ndelay = Weeks before extra"
+  ],
+  [
+    41,
+    "Thermal balance",
+    "power=20 k=2 ambient=25",
+    "Temperature rise (K) = 10, Steady-state estimate = 35 °C",
+    "Qdot loss=k(T−ambient). At steady state input=loss. This pedagogical model omits geometry, transient heat capacity, changing cooling and safety limits; use no hardware modifications.",
+    "power = Input power (W)\nk = Heat-loss coefficient (W/K)\nambient = Ambient (°C)"
+  ],
+  [
+    41,
+    "Thermal balance",
+    "power=20 k=5 ambient=25",
+    "Temperature rise (K) = 4, Steady-state estimate = 29 °C",
+    "Qdot loss=k(T−ambient). At steady state input=loss. This pedagogical model omits geometry, transient heat capacity, changing cooling and safety limits; use no hardware modifications.",
+    "power = Input power (W)\nk = Heat-loss coefficient (W/K)\nambient = Ambient (°C)"
+  ],
+  [
+    42,
+    "Expected value & sensitivity",
+    "p=30 v=20 cost=0 certain=5",
+    "Risky expected net = 6 h, Certain net = 5 h, Tie probability = 25%, EV preference = Risky",
+    "EV is an average. Tie outside 0–100% is not feasible. Consider downside, deadlines and utility before choosing.",
+    "p = Success probability (%)\nv = Success benefit (hours)\ncost = Setup cost (hours)\ncertain = Certain net benefit (hours)"
+  ],
+  [
+    42,
+    "Expected value & sensitivity",
+    "p=30 v=20 cost=5 certain=5",
+    "Risky expected net = 1 h, Certain net = 5 h, Tie probability = 50%, EV preference = Certain",
+    "EV is an average. Tie outside 0–100% is not feasible. Consider downside, deadlines and utility before choosing.",
+    "p = Success probability (%)\nv = Success benefit (hours)\ncost = Setup cost (hours)\ncertain = Certain net benefit (hours)"
+  ],
+  [
+    45,
+    "Conversion funnel",
+    "reach=100 trials=20 success=5 repeat=3",
+    "Trial / reach = 20%, Success / trial = 25%, Repeat / success = 60%",
+    "Hypothetical same-cohort nested funnel. Record eligibility, time window, raw counts and meaningful use.",
+    "reach = Qualified reach\ntrials = Trials\nsuccess = Successful uses\nrepeat = Repeat users"
+  ],
+  [
+    45,
+    "Conversion funnel",
+    "reach=100 trials=20 success=10 repeat=3",
+    "Trial / reach = 20%, Success / trial = 50%, Repeat / success = 30%",
+    "Hypothetical same-cohort nested funnel. Record eligibility, time window, raw counts and meaningful use.",
+    "reach = Qualified reach\ntrials = Trials\nsuccess = Successful uses\nrepeat = Repeat users"
+  ],
+  [
+    47,
+    "Waves & interference",
+    "f=5 a=1 noise=0.5",
+    "Period = 0.2 s, Amplitude = 1, Interference = 0.5",
+    "A single modeled sinusoid, not real speech. Here interference is another sinusoid to illustrate superposition.",
+    "f = Frequency (Hz)\na = Amplitude (relative)\nnoise = Interference amplitude"
+  ],
+  [
+    47,
+    "Waves & interference",
+    "f=10 a=1 noise=0.5",
+    "Period = 0.1 s, Amplitude = 1, Interference = 0.5",
+    "A single modeled sinusoid, not real speech. Here interference is another sinusoid to illustrate superposition.",
+    "f = Frequency (Hz)\na = Amplitude (relative)\nnoise = Interference amplitude"
+  ],
+  [
+    49,
+    "Forecast scoring",
+    "p1=80 o1=1 p2=70 o2=0 p3=50 o3=1",
+    "Binary Brier = 0.26, Baseline .5 = 0.25, Events = 3",
+    "Scores use one-event binary convention 0–1. Lower is better; compare the same resolved events. Three events cannot establish reliable calibration.",
+    "p1 = Forecast 1 (%)\no1 = Outcome 1 (0/1)\np2 = Forecast 2 (%)\no2 = Outcome 2 (0/1)\np3 = Forecast 3 (%)\no3 = Outcome 3 (0/1)"
+  ],
+  [
+    49,
+    "Forecast scoring",
+    "p1=80 o1=1 p2=10 o2=0 p3=50 o3=1",
+    "Binary Brier = 0.1, Baseline .5 = 0.25, Events = 3",
+    "Scores use one-event binary convention 0–1. Lower is better; compare the same resolved events. Three events cannot establish reliable calibration.",
+    "p1 = Forecast 1 (%)\no1 = Outcome 1 (0/1)\np2 = Forecast 2 (%)\no2 = Outcome 2 (0/1)\np3 = Forecast 3 (%)\no3 = Outcome 3 (0/1)"
+  ]
+]
